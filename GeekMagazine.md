@@ -23,3 +23,27 @@ Contenu : (citer chaque sources utilisées)
 signature
 
 
+## 1. Information internationalles
+Auteur : 
+## 2. Meilleur Objet
+Auteur : 
+
+## 3. Meilleur lieu à Epitech
+### Titre : Un lieu étonant
+### Châpo : 
+Auteur : Macéo JALBERT
+
+## 4. Meilleur et pire expérience à Epitech
+Auteur : 
+
+## 5. Trois conseils pour les tech 1
+Auteur : Macéo JALBERT
+
+## 6. Interview de tech4/5
+Auteur : Julien VIGNAU-ESPINE
+
+## 7. Résumé sur un évènement organisé
+Auteur : 
+
+## 8. Recette du meilleur plats avec les coupains
+Auteur : Julien VIGNAU ESPINE
