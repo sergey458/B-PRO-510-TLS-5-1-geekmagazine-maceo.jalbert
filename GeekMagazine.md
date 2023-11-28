@@ -24,17 +24,17 @@ signature
 
 
 ## 1. Information internationalles
-Auteur : 
+Auteur : Serge Borisenko
 ## 2. Meilleur Objet
-Auteur : 
+Auteur : Serge Borisenko
 
 ## 3. Meilleur lieu à Epitech
 ### Titre : Un lieu étonant
 ### Châpo : 
 Auteur : Macéo JALBERT
 
-## 4. Meilleur et pire expérience à Epitech
-Auteur : 
+## 4. Meilleure et pire expérience à Epitech
+Auteur : Florian Azema
 
 ## 5. Trois conseils pour les tech 1
 Auteur : Macéo JALBERT
@@ -43,7 +43,7 @@ Auteur : Macéo JALBERT
 Auteur : Julien VIGNAU-ESPINE
 
 ## 7. Résumé sur un évènement organisé
-Auteur : 
+Auteur : Florian Azema
 
 ## 8. Recette du meilleur plats avec les coupains
 Auteur : Julien VIGNAU ESPINE
