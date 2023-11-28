@@ -1,10 +1,10 @@
-1. an editorial on recent world news, which makes you react;
-2. a brief about the object you care about the most (photo required);
+1. an editorial on recent world news, which makes you react; [@Serge]
+2. a brief about the object you care about the most (photo required); [@Serge]
 3. a brief about your favorite place in the school (EPITECH) (photo required); [@Macéo]
-4. an article about the best and the worst experience you have had this year;
+4. an article about the best and the worst experience you have had this year; [@Florian]
 5. your 3 survival tips for Tech1 students ; [@Macéo]
 6. an interview with a Tech4 student currently abroad or Tech5 (photo required); [@Julien]
-7. a report on an event that you have organized or attended (event organized at school or outside): festival, competition, concert, match, video game show or car show or other, LAN Party , role play, voluntary action, ...;
+7. a report on an event that you have organized or attended (event organized at school or outside): [@Florian] festival, competition, concert, match, video game show or car show or other, LAN Party , role play, voluntary action, ...;
 8. the recipe for the dish you prefer, cooked your way for your evenings with friends; [@Julien]
 
 ## Format :
